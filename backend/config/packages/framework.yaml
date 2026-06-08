@@ -1,0 +1,10 @@
+framework:
+    secret: '%env(APP_SECRET)%'
+    session: true
+    
+    # ✅ Serializer activé
+    serializer:
+        enabled: true
+        mapping:
+            paths:
+                - '%kernel.project_dir%/src/Entity'
